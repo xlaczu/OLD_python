@@ -1,0 +1,2 @@
+największy stopień kaprekara = 4
+liczba posiadające ten stopień to = 7746
